@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*.dat
+*.env
+.env*
+.venv/
+node_modules/
+film/mix.wav
+film/preview*.jpg
+film/*.mp4
+.DS_Store
+Thumbs.db
+*.blend1
